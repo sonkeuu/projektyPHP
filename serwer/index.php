@@ -33,9 +33,18 @@
                         </div>
                         <form class="car-search" action="index.php#search" method="get">
                             <div class="search-fields">
-                                <label class="form-field search-field">
+                                <!-- <label class="form-field search-field">
                                     <span>Szukaj</span>
                                     <input class="form-control" type="search" name="fraza" placeholder="">
+                                </label> -->
+                                <label class="form-field search-field">
+                                    <span>Miasto</span>
+                                    <select class="form-control" name="kategoria">
+                                        <option value="">Wszystkie miasta</option>
+                                        <option value="katowice">Katowice</option>
+                                        <option value="krakow">Kraków</option>
+                                        <option value="gliwice">Gliwice</option>
+                                    </select>
                                 </label>
                                 <label class="form-field search-field">
                                     <span>Kategoria</span>

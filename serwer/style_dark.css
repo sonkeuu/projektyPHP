@@ -58,6 +58,15 @@ main {
     background: #e0e0e0;
 }
 
+.top-bar-user {
+    height: 50px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 36px;
+    background: #e0e0e0;
+}
+
 .top-bar-actions {
     display: flex;
     gap: 10px;
@@ -323,6 +332,40 @@ h1 {
 .employee-login-submit { min-height: 48px; margin-top: 4px; border-radius: 10px; font-weight: 750; }
 .employee-login-back { display: inline-block; margin-top: 24px; color: #554937; font-size: .9rem; text-decoration: none; }
 .employee-login-back:hover { color: #72262D; text-decoration: underline; }
+
+.user-login-page {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 75% 80%, rgba(68, 156, 156, 0.427), transparent 35%),
+        radial-gradient(ellipse at 35% 80%, rgba(62, 111, 190, 0.355), transparent 78%),
+        linear-gradient(120deg, #72262D, #554937 55%, #294b68);
+    background-attachment: fixed;
+}
+
+.user-login-page .employee-login-layout {
+    grid-template-columns: 1fr;
+    background: transparent;
+}
+
+.user-login-page .employee-login-panel {
+    width: 100%;
+    min-height: 100vh;
+    background: transparent;
+}
+
+.user-login-page .user-login-card {
+    border: 1px solid rgb(255 255 255 / 70%);
+    background: #fff;
+    color: #101827;
+    box-shadow: 0 24px 80px rgb(0 0 0 / 28%);
+}
+
+.user-login-page .user-login-help {
+    margin: 0;
+    color: #554937;
+    font-size: .85rem;
+    line-height: 1.6;
+}
 
 @media (max-width: 560px) {
     .top-bar { padding: 0 24px; }

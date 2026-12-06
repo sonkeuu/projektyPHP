@@ -7,16 +7,11 @@
     <title>Logowanie użytkownika — Wypożyczalnia Samochodów u Janusza</title>
     <link rel="stylesheet" href="../style_dark.css">
 </head>
-<body class="employee-login-body">
+<body class="employee-login-body user-login-page">
     <main class="employee-login-layout">
-        <section class="banner employee-login-banner" aria-label="Wypożyczalnia Samochodów u Janusza">
-            <div class="employee-login-brand">
-                <p class="banner-label">Wypożyczalnia Samochodów u Janusza</p><br>
-            </div>
-        </section>
 
         <section class="employee-login-panel" aria-labelledby="employee-login-title">
-            <div class="card employee-login-card">
+            <div class="card employee-login-card user-login-card">
                 <p class="employee-login-eyebrow">Logowanie do systemu dla użytkownika</p>
                 <h2 id="employee-login-title">Zaloguj się</h2>
 
@@ -30,9 +25,7 @@
                         <input class="form-control" type="password" name="password" autocomplete="current-password" placeholder="Wpisz hasło" required>
                     </label>
                     <button class="button-primary nav button" type="submit">Zaloguj się</button>
-                    <div class="description" style="font-size: small;">W przypadku problemu z logowaniem, skontaktuj się z administratorem systemu
-                    pod numerem: +48 000 000 000
-                    </div>
+                    <button class="button-primary nav button" onclick="window.location.href='register.php'">Zarejestruj się</button>
                 </form>
                 <a class="employee-login-back" href="../index.php">Powrót na stronę główną</a>
             </div>
