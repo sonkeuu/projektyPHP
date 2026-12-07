@@ -22,22 +22,48 @@
                 <button type="button" onclick="window.location.href='contact.php'">Kontakt</button>
             </nav>
 
-            <article class="about-page catalog-page">
+                        <article class="about-page" style="max-width:100%">
                 <div class="about-intro">
-                    <p class="eyebrow">Wybierz samochód według własnych potrzeb i celu</p>
+                    <p class="eyebrow">wybierz samochód według własnych potrzeb i celu</p>
                     <h1>Zobacz<span> co oferujemy.</span></h1>
+                    <p class="about-lead"></p>
                 </div>
+
                 <div class="about-grid catalog-grid">
                     <section class="card about-card">
-                        <h2>Tu będzie zdjęcie samochodu</h2><br>
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
+                        <div class="description">Fiat Seicento</div>
+                    </section>
+                    <section class="card about-card">
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
                         <div class="description">A tu jego opis marki</div>
                     </section>
                     <section class="card about-card">
-                        <h2>Tu będzie zdjęcie samochodu</h2><br>
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
                         <div class="description">A tu jego opis marki</div>
                     </section>
                     <section class="card about-card">
-                        <h2>Tu będzie zdjęcie samochodu</h2><br>
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
+                        <div class="description">A tu jego opis marki</div>
+
+                    </section>
+                </div>
+
+                <div class="about-grid catalog-grid">
+                    <section class="card about-card">
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
+                        <div class="description">A tu jego opis marki</div>
+                    </section>
+                    <section class="card about-card">
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
+                        <div class="description">A tu jego opis marki</div>
+                    </section>
+                    <section class="card about-card">
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
+                        <div class="description">A tu jego opis marki</div>
+                    </section>
+                    <section class="card about-card">
+                        <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>
                         <div class="description">A tu jego opis marki</div>
 
                     </section>

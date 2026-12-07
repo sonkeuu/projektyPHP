@@ -74,7 +74,8 @@
                                     <input class="form-control" type="date" name="data_do">
                                 </label>
                             </div><br>
-                            <button class="button-primary nav button" type="submit">Szukaj</button>
+                            <!-- <button class="button-primary nav button" type="submit">Szukaj</button> -->
+                            <button type="button" class="button-primary nav button" onclick="window.location.href='clients/catalog_search.php'">Szukaj</button>
                         </form>
                     </section>
                 </div>

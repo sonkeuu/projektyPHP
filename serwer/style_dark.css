@@ -49,6 +49,10 @@ main {
 
 .content { padding: 0 36px 40px; }
 
+.about-grid.catalog-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .top-bar {
     height: 50px;
     display: flex;
@@ -166,8 +170,12 @@ h1 {
 }
 
 .catalog-page .catalog-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     width: 100%;
+}
+
+.catalog-search-page .catalog-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .about-intro,
@@ -376,6 +384,8 @@ h1 {
     nav button { padding: 9px 13px; }
     .about-page, .contact-page { padding-top: 32px; }
     .catalog-page .catalog-grid { grid-template-columns: 1fr; }
+    .catalog-search-page .catalog-grid { grid-template-columns: 1fr; }
+    .about-grid.catalog-grid { grid-template-columns: 1fr; }
     .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; }
     .about-card-wide, .contact-hours { grid-column: auto; }
     .about-card, .contact-card { padding: 22px; }
