@@ -221,6 +221,32 @@ h1 {
 
 .about-card, .contact-card { padding: 26px 28px; }
 
+.panel-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 190px;
+    color: #101827;
+    font: inherit;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color .18s ease, background-color .18s ease, transform .18s ease;
+}
+
+.panel-card:hover {
+    border-color: rgb(137 54 59 / 45%);
+    background: linear-gradient(145deg, rgb(137 54 59 / 10%), rgb(0 0 0 / 2%));
+    transform: translateY(-2px);
+}
+
+.panel-card:focus-visible {
+    outline: 3px solid #89363B;
+    outline-offset: 3px;
+}
+
 .about-card-wide { grid-column: 1 / -1; }
 
 .about-card h2,
@@ -281,6 +307,25 @@ h1 {
     padding: 0 18px;
 }
 
+.sort-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    margin: 18px auto 28px;
+}
+
+.sort-toolbar-label {
+    color: #3C3121;
+    font-weight: 650;
+}
+
+.sort-toolbar .form-control {
+    width: min(100%, 300px);
+    min-height: 40px;
+}
+
 .about-highlight {
     border-color: rgb(137 54 59 / 30%);
     background: linear-gradient(110deg, rgb(200 138 129 / 22%), rgb(0 0 0 / 3%));
@@ -316,6 +361,106 @@ h1 {
 .contact-card address { color: #3C3121; font-style: normal; line-height: 1.8; }
 .tax-id { margin: 18px 0 0; color: #554937; }
 .contact-hours { grid-column: 1 / -1; }
+
+.reservation-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgb(0 0 0 / 60%);
+}
+
+.reservation-modal-backdrop[hidden] { display: none; }
+
+.reservation-modal {
+    width: min(100%, 440px);
+    padding: 28px;
+    border: 1px solid rgb(0 0 0 / 10%);
+    border-radius: 16px;
+    background: #fff;
+    color: #101827;
+    box-shadow: 0 20px 60px rgb(0 0 0 / 30%);
+}
+
+.reservation-modal h2 { margin: 0 0 14px; font-size: 1.35rem; }
+.reservation-modal p { margin: 0 0 22px; color: #3C3121; line-height: 1.6; }
+
+.payment-modal {
+    width: min(100%, 900px);
+    padding: 0;
+    overflow: hidden;
+}
+
+.payment-modal-header {
+    padding: 22px 28px;
+    border-bottom: 1px solid rgb(0 0 0 / 10%);
+}
+
+.payment-modal-header h2 { margin: 0; }
+
+.payment-modal-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.payment-methods {
+    display: grid;
+    gap: 10px;
+    padding: 24px 28px;
+    border-right: 1px solid rgb(0 0 0 / 10%);
+}
+
+.payment-method {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 10px 14px;
+    border: 1px solid rgb(0 0 0 / 14%);
+    border-radius: 10px;
+    background: #fff;
+    color: #3C3121;
+    cursor: pointer;
+}
+
+.payment-method:has(input:checked) {
+    border-color: #89363B;
+    background: #f8eeee;
+}
+
+.payment-method input { accent-color: #72262D; }
+
+.payment-transaction { padding: 28px; }
+.payment-transaction h3 { margin: 0 0 16px; font-size: 1.1rem; }
+.payment-transaction dl { margin: 0; }
+.payment-transaction dl div { display: flex; justify-content: space-between; gap: 14px; padding: 12px 0; border-top: 1px solid rgb(0 0 0 / 9%); }
+.payment-transaction dt { color: #776d5d; }
+.payment-transaction dd { margin: 0; color: #101827; font-weight: 650; text-align: right; }
+.payment-transaction .payment-total { margin-top: 8px; padding-top: 18px; font-size: 1.05rem; }
+.payment-transaction .payment-total dd { color: #72262D; font-size: 1.2rem; }
+
+.payment-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 18px 28px;
+    border-top: 1px solid rgb(0 0 0 / 10%);
+}
+
+.payment-modal-actions button { min-width: 110px; }
+.payment-close { padding: 10px 17px; border: 1px solid rgb(0 0 0 / 18%); border-radius: 999px; background: transparent; color: #3C3121; font: inherit; cursor: pointer; }
+.payment-close:hover { background: rgb(0 0 0 / 5%); }
+
+@media (max-width: 640px) {
+    .payment-modal { max-height: calc(100vh - 32px); overflow-y: auto; }
+    .payment-modal-columns { grid-template-columns: 1fr; }
+    .payment-methods { border-right: 0; border-bottom: 1px solid rgb(0 0 0 / 10%); padding: 18px 20px; }
+    .payment-transaction { padding: 22px 20px; }
+    .payment-modal-header { padding: 18px 20px; }
+    .payment-modal-actions { padding: 16px 20px; }
+}
 
 .employee-login-body { background: #e0e0e0; }
 .employee-login-layout {
@@ -389,6 +534,8 @@ h1 {
     .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; }
     .about-card-wide, .contact-hours { grid-column: auto; }
     .about-card, .contact-card { padding: 22px; }
+    .sort-toolbar { flex-wrap: wrap; }
+    .sort-toolbar .form-control { flex: 1 1 100%; width: 100%; }
     .search-card { padding: 22px; }
     .search-fields { grid-template-columns: 1fr; }
     .search-submit { width: 100%; }

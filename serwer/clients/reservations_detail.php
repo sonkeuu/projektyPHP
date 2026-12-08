@@ -13,10 +13,10 @@
         <?php include __DIR__ . '/topbar.php'; 
         $rezerwacja = '26724021';
         $samochod = 'Bentley Bentayga Speed';
-        $termin_od = '20.12.2027';
-        $termin_do = '27.12.2027';
-        $oddzial_wyp = 'Gliwice';
-        $oddzial_odd = 'Katowice';
+        $termin_od = '09.12.2026';
+        $termin_do = '16.12.2026';
+        $oddzial_wyp = 'Katowice';
+        $oddzial_odd = 'Kraków';
         $klient = 'Jan Kowalski';
         $kierowca = 'Jan Kowalski';
         $dodatkowy_kierowca = 'Nie dotyczy';
@@ -24,9 +24,10 @@
         $numer_prawa_jazdy = 'XYZ987654';
         $status = 'Oczekująca';
         $pakiet = 'Comfort';
-        $kaucja = '1000 zł';
-        $cena = '5000 zł';
-        $dodatkowe_uslugi = 'Nie dotyczy';
+        $kaucja = 1000;
+        $cena = 5000;
+        $suma = $kaucja + $cena;
+        $dodatkowe_uslugi = 'Fotelik (+80zł)';
 
         ?>
 
@@ -69,8 +70,9 @@
                         <td><strong>Nr prawа jazdy:</strong> $numer_prawa_jazdy<br><br></td></tr><tr>
                         <td><strong>Pakiet:</strong> $pakiet</td></tr><tr>
                         <td><strong>Dodatkowe usługi:</strong> $dodatkowe_uslugi</td></tr>  
-                        <td><strong>Kaucja:</strong> $kaucja<br><br></td></tr><tr>
-                        <td><h2>Cena: $cena</h2></td></tr>  
+                        <td><strong>Kaucja:</strong> $kaucja zł<br></td></tr><tr>
+                        <td><strong>Cena:</strong> $cena zł<br><br></td></tr>  
+                        <td><h2>Koszt: $suma zł</h2></td></tr> 
                         </table>                  
                         
                         </td></tr></table>";
@@ -78,8 +80,11 @@
                         ?>
                     
                     </p>
-                    <br>
+                    <br><div style="text-align: center;">
                         <button class="button-primary nav button" type="button" onclick="window.location.href='reservations.php'">Powrót</button>
+                        <button class="button-primary nav button" type="button" onclick="window.location.href='reservations.php'">Edytuj rezerwację</button>
+                        <button class="button-primary nav button" type="button" onclick="window.location.href='reservations.php'">Zrezygnuj</button>
+                    </div>
                     </section>
                 </div>
             </article>

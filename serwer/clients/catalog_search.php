@@ -73,6 +73,19 @@
                     </section>
                 </div>
 
+                <form class="sort-toolbar" action="search.php" method="get">
+                    <label class="sort-toolbar-label" for="sort-order">Sortowanie</label>
+                    <select class="form-control" id="sort-order" name="sort">
+                        <option value="popularityu">Popularność rosnąco</option>
+                        <option value="popularityd">Popularność malejąco</option>
+                        <option value="ocenyu">Oceny rosnąco</option>
+                        <option value="ocenyd">Oceny malejąco</option>
+                        <option value="cenau">Cena rosnąco</option>
+                        <option value="cenad">Cena malejąco</option>
+                    </select>
+                    <button class="button-primary nav button" type="submit">Szukaj</button>
+                </form>
+
                 <div class="about-grid catalog-grid">
                     <section class="card about-card">
                         <h2>Tu będzie zdjęcie samochodu</h2><br><br><br>

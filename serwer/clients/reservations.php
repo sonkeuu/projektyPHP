@@ -13,11 +13,10 @@
         <?php include __DIR__ . '/topbar.php'; 
         $rezerwacja = '26724021';
         $samochod = 'Bentley Bentayga Speed';
-        $termin_od = '20.12.2027';
-        $termin_do = '27.12.2027';
-        $oddzial_wyp = 'Gliwice';
-        $oddzial_odd = 'Katowice';
-
+        $termin_od = '09.12.2026';
+        $termin_do = '16.12.2026';
+        $oddzial_wyp = 'Katowice';
+        $oddzial_odd = 'Kraków';
         ?>
 
         <section class="content">
