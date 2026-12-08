@@ -33,7 +33,7 @@
                     <button class="card about-card panel-card" type="button" onclick="window.location.href='harmonogram.php'">
                         <span>Harmonogram wynajmów</span>
                     </button>
-                    <button class="card about-card panel-card" type="button" onclick="window.location.href='search.php'">
+                    <button class="card about-card panel-card" type="button" onclick="window.location.href='documents.php'">
                         <span>Dokumenty</span>
                     </button>
                     <button class="card about-card panel-card" type="button" onclick="window.location.href='report.php'">

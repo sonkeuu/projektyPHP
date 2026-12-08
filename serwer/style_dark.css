@@ -213,6 +213,70 @@ h1 {
     margin-top: 32px;
 }
 
+.about-grid-documents {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0px;
+    margin-top: 32px;
+}
+
+.documents-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 7px;
+}
+
+.documents-grid .panel-card {
+    grid-column: 1;
+    min-height: 46px;
+    padding: 8px 16px;
+    font-size: .95rem;
+}
+
+.documents-grid .documents-print-button {
+    grid-column: 2;
+    grid-row: 10;
+    align-self: center;
+    justify-self: center;
+    width: min(80%, 220px);
+}
+
+.report-outer-table {
+    width: 100%;
+    margin: 0 auto;
+    table-layout: fixed;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.report-outer-table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.report-outer-table .form-field {
+    margin-inline: auto;
+}
+
+.report-description {
+    min-height: 150px;
+    padding: 10px 12px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.report-file-input {
+    min-height: 44px;
+    padding: 8px;
+}
+
+.documents-grid .panel-card.is-active,
+.documents-grid .panel-card:focus-visible {
+    border-color: #000;
+    background: #000;
+    color: #fff;
+}
+
 .card {
     border: 1px solid rgb(0 0 0 / 9%);
     border-radius: 16px;
@@ -532,6 +596,8 @@ h1 {
     .catalog-search-page .catalog-grid { grid-template-columns: 1fr; }
     .about-grid.catalog-grid { grid-template-columns: 1fr; }
     .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; }
+    .documents-grid { grid-template-columns: 1fr; width: 100%; }
+    .documents-grid .documents-print-button { grid-column: 1; grid-row: auto; width: 100%; }
     .about-card-wide, .contact-hours { grid-column: auto; }
     .about-card, .contact-card { padding: 22px; }
     .sort-toolbar { flex-wrap: wrap; }
