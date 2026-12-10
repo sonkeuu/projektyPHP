@@ -17,7 +17,7 @@
         <section class="content">
             <nav aria-label="Menu główne">
                 <button type="button" onclick="window.location.href='city.php'" aria-current="page" class="active">O lokalizacji</button>
-                <button type="button" onclick="window.location.href='catalog.php'">Flota</button>
+                <button type="button" onclick="window.location.href='cars.php'">Flota</button>
             </nav>
 
             <article class="about-page" style="max-width:100%">
@@ -38,8 +38,9 @@
                             oraz dodatkowych pakietów ubezpieczeniowych. Zapraszamy do odwiedzenia naszego 
                             oddziału.<br><br>
                             -> Pojazdy w oddziale: <strong>21</strong><br>
-                            -> Pojazdy we wszystkich oddziałach: <strong>65</strong><br>
+                            -> Pojazdy we wszystkich oddziałach: <strong>35</strong><br>
                             -> W trasie: <strong>34</strong><br>
+                            -> Cała flota: <strong>90</strong><br>
                         </p>
                     </section>
                     <section class="card about-card">
