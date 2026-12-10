@@ -33,6 +33,9 @@
             <nav aria-label="Menu główne">
                 <button type="button" onclick="window.location.href='city.php'" >O lokalizacji</button>
                 <button type="button" onclick="window.location.href='cars.php'" aria-current="page" class="active">Flota</button>
+                <button type="button" onclick="window.location.href='city.php'" >Katowice</button>
+                <button type="button" onclick="window.location.href='city.php'" aria-current="page" class="active">Gliwice</button>
+                <button type="button" onclick="window.location.href='city.php'" >Kraków</button>
             </nav>
                             <div class="statistics-metrics">
                     <section class="card statistics-card">
@@ -68,7 +71,7 @@
                         <option value="cenad">Status malejąco</option>
                     </select>
                     <button class="button-primary nav button" type="submit">Szukaj</button>
-                    <button class="button-primary nav button" type="submit">Dodaj pojazd</button>
+                    <button class="button-primary nav button" type="button" onclick="window.location.href='add_car.php'">Dodaj pojazd</button>
                 </form>
 
                 <div class="about-grid" style="max-width:100%">

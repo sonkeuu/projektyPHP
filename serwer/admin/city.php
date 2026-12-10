@@ -18,6 +18,9 @@
             <nav aria-label="Menu główne">
                 <button type="button" onclick="window.location.href='city.php'" aria-current="page" class="active">O lokalizacji</button>
                 <button type="button" onclick="window.location.href='cars.php'">Flota</button>
+                <button type="button" onclick="window.location.href='city.php'" >Katowice</button>
+                <button type="button" onclick="window.location.href='city.php'" aria-current="page" class="active">Gliwice</button>
+                <button type="button" onclick="window.location.href='city.php'" >Kraków</button>
             </nav>
 
             <article class="about-page" style="max-width:100%">
